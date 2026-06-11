@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cash Flow Tracker</title>
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link rel="stylesheet" href="/static/css/grid.css">
+    <link rel="stylesheet" href="/static/css/reconciliation.css">
+
+    <!-- Vendored Libraries (from CDN) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/3.9.1/chart.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+</head>
+<body>
+    <!-- Header / Navigation -->
+    <header class="app-header">
+        <div class="header-container">
+            <div class="logo">
+                <h1>💰 Cash Flow Tracker</h1>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#/" id="nav-dashboard" class="nav-link" onclick="navigateTo('dashboard')">Dashboard</a></li>
+                    <li><a href="#/expenses" id="nav-expenses" class="nav-link" onclick="navigateTo('expenses')">Expenses</a></li>
+                    <li><a href="#/inflows" id="nav-inflows" class="nav-link" onclick="navigateTo('inflows')">Inflows</a></li>
+                    <li><a href="#/import-entries" id="nav-import-entries" class="nav-link" onclick="navigateTo('import-entries')">Import</a></li>
+                    <li><a href="#/reconcile" id="nav-reconcile" class="nav-link" onclick="navigateTo('reconcile')">Reconciliation</a></li>
+                    <li><a href="#/forecast" id="nav-forecast" class="nav-link" onclick="navigateTo('forecast')">Forecast</a></li>
+                    <li><a href="#/charts" id="nav-charts" class="nav-link" onclick="navigateTo('charts')">Charts</a></li>
+                    <li><a href="#/comparison" id="nav-comparison" class="nav-link" onclick="navigateTo('comparison')">Compare</a></li>
+                    <li><a href="#/audit" id="nav-audit" class="nav-link" onclick="navigateTo('audit')">Audit Log</a></li>
+                    <li><a href="#/settings" id="nav-settings" class="nav-link" onclick="navigateTo('settings')">Settings</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="app-main">
+        <div id="app-content">
+            <!-- Page content will be rendered here by the router -->
+        </div>
+    </main>
+
+    <!-- Toast / Notification -->
+    <div id="toast" class="toast"></div>
+
+    <!-- Modal Overlay -->
+    <div id="modal-overlay" class="modal-overlay" onclick="closeModal(event)"></div>
+    <div id="modal" class="modal"></div>
+
+    <!-- JavaScript -->
+    <script src="/static/js/utils.js"></script>
+    <script src="/static/js/api.js"></script>
+    <script src="/static/js/category-cache.js"></script>
+
+    <!-- Page-specific Scripts -->
+    <script src="/static/js/entries.js"></script>
+    <script src="/static/js/expenses.js"></script>
+    <script src="/static/js/inflows.js"></script>
+    <script src="/static/js/import-entries.js"></script>
+    <script src="/static/js/reconciliation.js"></script>
+    <script src="/static/js/forecast.js"></script>
+    <script src="/static/js/charts.js"></script>
+    <script src="/static/js/comparison.js"></script>
+    <script src="/static/js/export.js"></script>
+    <script src="/static/js/grid-inline-edit.js"></script>
+    <script src="/static/js/alerts-widget.js"></script>
+    <script src="/static/js/settings.js"></script>
+    <script src="/static/js/audit.js"></script>
+
+    <!-- Main App (router) - must be last -->
+    <script src="/static/js/app.js"></script>
+</body>
+</html>

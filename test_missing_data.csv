@@ -1,0 +1,9 @@
+Date,Description,Debit,Credit,Balance
+2026-06-08,Opening Balance,,50000000,50000000
+2026-06-08,ABC Supplier Ltd,1500000,,48500000
+,Missing Date Transaction,200000,,48300000
+2026-06-09,Empty Amount Txn,,,49300000
+2026-06-09,Acme Corp - Payment,,-1000000,50300000
+2026-06-10,XYZ Vendor,,2500000,47800000
+2026-06-10,,300000,,47500000
+2026-06-11,Payroll - Monthly Salaries,5000000,,44500000

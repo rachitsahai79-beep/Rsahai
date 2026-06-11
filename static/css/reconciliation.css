@@ -1,0 +1,333 @@
+/* Reconciliation UI Styling */
+
+.reconciliation-container {
+    max-width: 100%;
+    margin: 0;
+}
+
+.reconciliation-section {
+    background-color: white;
+    border-radius: 4px;
+    padding: var(--spacing-md);
+    margin-bottom: var(--spacing-md);
+}
+
+/* ============================================================================
+   Upload Zone
+   ============================================================================ */
+
+.upload-zone {
+    border: 2px dashed var(--color-border);
+    border-radius: 8px;
+    padding: var(--spacing-xl);
+    text-align: center;
+    background-color: #f9fafb;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.upload-zone:hover {
+    border-color: var(--color-secondary);
+    background-color: rgba(52, 152, 219, 0.02);
+}
+
+.upload-icon {
+    font-size: 48px;
+    margin-bottom: var(--spacing-md);
+}
+
+.upload-zone h3 {
+    margin: 0 0 var(--spacing-sm) 0;
+    color: var(--color-dark);
+}
+
+.upload-zone p {
+    color: #7f8c8d;
+    margin: 0 0 var(--spacing-md) 0;
+}
+
+.upload-progress {
+    margin-top: var(--spacing-md);
+}
+
+.progress-bar {
+    width: 100%;
+    height: 8px;
+    background-color: #ecf0f1;
+    border-radius: 4px;
+    overflow: hidden;
+    margin-top: var(--spacing-sm);
+}
+
+.progress-fill {
+    height: 100%;
+    background-color: var(--color-secondary);
+    animation: progress 2s ease-in-out infinite;
+}
+
+@keyframes progress {
+    0% { width: 0%; }
+    50% { width: 70%; }
+    100% { width: 100%; }
+}
+
+/* ============================================================================
+   Preview Section
+   ============================================================================ */
+
+.preview-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--spacing-lg);
+}
+
+.preview-header h3 {
+    margin: 0;
+}
+
+.preview-footer {
+    display: flex;
+    gap: var(--spacing-md);
+    justify-content: flex-end;
+}
+
+.reconciliation-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: var(--spacing-md) 0;
+}
+
+.reconciliation-table th {
+    background-color: var(--color-primary);
+    color: white;
+    padding: var(--spacing-md);
+    text-align: left;
+    font-weight: 600;
+}
+
+.reconciliation-table td {
+    padding: var(--spacing-md);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.reconciliation-table tr:hover {
+    background-color: #f8f9fa;
+}
+
+.score-badge {
+    display: inline-block;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.score-high {
+    background-color: rgba(39, 174, 96, 0.2);
+    color: var(--color-success);
+}
+
+.score-medium {
+    background-color: rgba(243, 156, 18, 0.2);
+    color: var(--color-warning);
+}
+
+.score-low {
+    background-color: rgba(149, 165, 166, 0.2);
+    color: #7f8c8d;
+}
+
+/* ============================================================================
+   Results Section
+   ============================================================================ */
+
+.results-header {
+    margin-bottom: var(--spacing-lg);
+}
+
+.results-summary {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-lg);
+}
+
+.result-card {
+    background-color: white;
+    border-radius: 6px;
+    padding: var(--spacing-lg);
+    text-align: center;
+    border-left: 4px solid #ccc;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.result-matched {
+    border-left-color: var(--color-success);
+}
+
+.result-possible {
+    border-left-color: var(--color-warning);
+}
+
+.result-unplanned {
+    border-left-color: var(--color-secondary);
+}
+
+.result-unmatched {
+    border-left-color: var(--color-danger);
+}
+
+.result-number {
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--color-dark);
+    margin-bottom: var(--spacing-sm);
+}
+
+.result-label {
+    font-size: 13px;
+    color: #7f8c8d;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.results-tabs {
+    display: flex;
+    gap: var(--spacing-sm);
+    border-bottom: 1px solid var(--color-border);
+    margin-bottom: var(--spacing-lg);
+}
+
+.tab-btn {
+    padding: var(--spacing-md) var(--spacing-lg);
+    background: none;
+    border: none;
+    border-bottom: 3px solid transparent;
+    color: #7f8c8d;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.tab-btn:hover {
+    color: var(--color-dark);
+}
+
+.tab-btn.active {
+    color: var(--color-secondary);
+    border-bottom-color: var(--color-secondary);
+}
+
+.results-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.results-table th {
+    background-color: #f8f9fa;
+    padding: var(--spacing-md);
+    text-align: left;
+    font-weight: 600;
+    color: var(--color-dark);
+    border-bottom: 2px solid var(--color-border);
+}
+
+.results-table td {
+    padding: var(--spacing-md);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.results-table tr:hover {
+    background-color: #f8f9fa;
+}
+
+.results-footer {
+    display: flex;
+    gap: var(--spacing-md);
+    justify-content: flex-end;
+}
+
+/* ============================================================================
+   Past Uploads
+   ============================================================================ */
+
+.uploads-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: var(--spacing-md);
+}
+
+.uploads-table th {
+    background-color: #f8f9fa;
+    padding: var(--spacing-md);
+    text-align: left;
+    font-weight: 600;
+    color: var(--color-dark);
+    border-bottom: 2px solid var(--color-border);
+}
+
+.uploads-table td {
+    padding: var(--spacing-md);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.uploads-table tr:hover {
+    background-color: #f8f9fa;
+}
+
+.badge-done {
+    background-color: rgba(39, 174, 96, 0.2);
+    color: var(--color-success);
+}
+
+.badge-processing {
+    background-color: rgba(52, 152, 219, 0.2);
+    color: var(--color-secondary);
+}
+
+.badge-failed {
+    background-color: rgba(231, 76, 60, 0.2);
+    color: var(--color-danger);
+}
+
+/* ============================================================================
+   Responsive
+   ============================================================================ */
+
+@media (max-width: 768px) {
+    .results-summary {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .upload-zone {
+        padding: var(--spacing-lg);
+    }
+
+    .upload-icon {
+        font-size: 36px;
+    }
+
+    .results-tabs {
+        flex-wrap: wrap;
+    }
+
+    .tab-btn {
+        padding: var(--spacing-sm) var(--spacing-md);
+    }
+
+    .reconciliation-table,
+    .results-table,
+    .uploads-table {
+        font-size: 12px;
+    }
+
+    .reconciliation-table th,
+    .reconciliation-table td,
+    .results-table th,
+    .results-table td,
+    .uploads-table th,
+    .uploads-table td {
+        padding: var(--spacing-sm);
+    }
+}

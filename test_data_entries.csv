@@ -1,0 +1,41 @@
+type,date,category,party,description,planned_amount,actual_amount,status
+expense,2026-06-01,admin,Office Supplies Co,Monthly office supplies,50000,48500,paid
+expense,2026-06-01,admin,Space Rental,Monthly office rent,500000,500000,paid
+income,2026-06-02,invoice,Acme Corp,Invoice #INV-2501 - May delivery,1000000,1000000,received
+expense,2026-06-03,production,Vendor A,Raw materials - production batch A,500000,515000,paid
+expense,2026-06-05,employee,Payroll,Monthly salaries - June 2026,2000000,2000000,paid
+expense,2026-06-05,statutory,GST Department,GST quarterly payment,300000,300000,paid
+income,2026-06-07,milestone,Beta Client,Delivery milestone completion,750000,750000,received
+expense,2026-06-08,sales,Marketing Agency,Digital marketing campaign,200000,225000,paid
+expense,2026-06-10,production,Vendor B,Packaging materials,100000,98000,paid
+expense,2026-06-12,admin,Utilities,Electricity and water bill,75000,82000,paid
+income,2026-06-14,invoice,XYZ Solutions,Invoice #INV-2502 - April maintenance,500000,500000,received
+expense,2026-06-15,ip,License Vendor,Software licenses renewal,150000,150000,paid
+expense,2026-06-18,sales,Event Mgmt,Conference sponsorship,250000,0,missed
+income,2026-06-19,advance,New Client Inc,Project advance payment,2000000,2000000,received
+expense,2026-06-20,production,Raw Materials Corp,Bulk raw materials purchase,800000,820000,paid
+expense,2026-06-22,admin,Office Furniture,New desk and chairs,180000,180000,paid
+expense,2026-06-25,employee,Contractor Payment,Contract work - June,300000,0,planned
+income,2026-06-26,invoice,Global Tech,Invoice #INV-2503 - Support services,300000,300000,received
+expense,2026-06-28,statutory,Tax Payment,Quarterly income tax,400000,400000,paid
+expense,2026-06-30,admin,Insurance,Monthly insurance premium,100000,100000,paid
+expense,2026-07-01,admin,Office Supplies Co,Monthly office supplies,50000,52000,paid
+expense,2026-07-01,admin,Space Rental,Monthly office rent,500000,500000,paid
+income,2026-07-02,invoice,Acme Corp,Invoice #INV-2601 - June delivery,1200000,1200000,received
+expense,2026-07-03,production,Vendor A,Raw materials - production batch B,550000,550000,paid
+expense,2026-07-05,employee,Payroll,Monthly salaries - July 2026,2000000,2000000,paid
+expense,2026-07-05,statutory,GST Department,GST monthly payment,250000,250000,paid
+income,2026-07-08,milestone,Beta Client,Feature release milestone,500000,0,planned
+expense,2026-07-08,sales,Marketing Agency,Social media content creation,150000,150000,paid
+expense,2026-07-10,production,Vendor B,Packaging materials,120000,120000,paid
+expense,2026-07-12,admin,Utilities,Electricity and water bill,75000,75000,paid
+income,2026-07-14,invoice,XYZ Solutions,Invoice #INV-2602 - May maintenance,500000,500000,received
+expense,2026-07-15,ip,License Vendor,Development tools subscription,100000,100000,paid
+expense,2026-07-16,sales,Advertising,Google Ads campaign,300000,325000,paid
+income,2026-07-18,advance,Returning Client,Project retainer payment,1000000,1000000,received
+expense,2026-07-20,production,Raw Materials Corp,Raw materials,750000,0,delayed
+expense,2026-07-22,admin,Office Furniture,Monitor and peripherals,120000,120000,paid
+expense,2026-07-25,employee,Contractor Payment,Contract work - July,350000,350000,paid
+income,2026-07-26,invoice,Global Tech,Invoice #INV-2603 - Support services,400000,400000,received
+expense,2026-07-28,statutory,Tax Payment,Quarterly income tax,400000,0,planned
+expense,2026-07-31,admin,Insurance,Monthly insurance premium,100000,100000,paid

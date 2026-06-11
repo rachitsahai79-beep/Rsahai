@@ -1,0 +1,11 @@
+type,date,category,party,planned_amount,description,status
+expense,2026-06-10,production,ABC Supplier,5000,Raw materials purchase,planned
+expense,2026-06-10,admin,Office Depot,2000,Office supplies,planned
+expense,2026-06-11,sales,Marketing Agency,3000,Digital marketing,planned
+expense,2026-06-11,employee,Company Payroll,50000,Monthly salaries,planned
+income,2026-06-10,advance,Acme Corp,10000,Project advance payment,planned
+income,2026-06-10,invoice,TechCorp Ltd,15000,Invoice payment received,planned
+income,2026-06-11,milestone,GlobalTech,20000,Milestone delivery payment,planned
+expense,2026-06-12,statutory,Tax Authority,8000,Quarterly tax payment,planned
+expense,2026-06-12,ip,License Provider,5000,Software licenses,planned
+income,2026-06-12,other,Misc Client,3000,Miscellaneous income,planned

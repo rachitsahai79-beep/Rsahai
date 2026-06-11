@@ -1,0 +1,15 @@
+Date,Description,Debit,Credit,Balance
+2026-06-08,Opening Balance,,50000000,50000000
+2026-06-08,ABC Supplier Ltd - Invoice #123,1500000,,48500000
+2026-06-08,Office Depot - Supplies,200000,,48300000
+2026-06-09,Acme Corp - Payment Received,,-1000000,49300000
+2026-06-09,Electricity Bill,500000,,48800000
+2026-06-09,TechCorp Ltd - Invoice Payment,,-1500000,50300000
+2026-06-10,XYZ Vendor - Raw Materials,2500000,,47800000
+2026-06-10,Marketing Agency - Campaign,300000,,47500000
+2026-06-10,GlobalTech - Milestone Payment,,-2000000,49500000
+2026-06-11,Payroll - Monthly Salaries,5000000,,44500000
+2026-06-11,License Provider - Software,500000,,44000000
+2026-06-11,Misc Client - Other Income,,-300000,44300000
+2026-06-12,Tax Authority - Quarterly,800000,,43500000
+2026-06-12,Equipment Vendor,1200000,,42300000

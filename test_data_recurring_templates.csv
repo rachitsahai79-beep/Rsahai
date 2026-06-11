@@ -1,0 +1,9 @@
+type,category,party,description,planned_amount,frequency,day_of_month,start_date,end_date
+expense,admin,Space Rental,Monthly office rent,500000,monthly,1,2026-06-01,2026-12-31
+expense,employee,Payroll,Monthly salaries,2000000,monthly,5,2026-06-01,2026-12-31
+expense,admin,Utilities,Electricity and water,75000,monthly,12,2026-06-01,2026-12-31
+expense,admin,Insurance,Monthly insurance premium,100000,monthly,30,2026-06-01,2026-12-31
+expense,ip,License Vendor,Monthly software licenses,100000,monthly,15,2026-06-01,2026-12-31
+expense,statutory,GST Department,Quarterly GST payment,300000,quarterly,5,2026-06-01,2026-12-31
+income,invoice,Acme Corp,Recurring monthly invoice,1000000,monthly,15,2026-06-01,2026-12-31
+income,advance,Retainer Client,Monthly retainer payment,500000,monthly,20,2026-06-01,2026-12-31

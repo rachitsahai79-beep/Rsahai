@@ -1,0 +1,23 @@
+type,date,category,party,description,planned_amount,actual_amount,status
+expense,2026-06-10,production,ABC Raw Materials,Raw materials batch 1,500000,500000,paid
+expense,2026-06-10,admin,Office Supplies Co,Monthly office supplies,50000,45000,paid
+expense,2026-06-10,sales,Marketing Agency,Social media campaign,100000,,planned
+expense,2026-06-11,production,XYZ Suppliers,Components for assembly,300000,,planned
+expense,2026-06-11,admin,Facility Management,Rent for June,200000,200000,paid
+expense,2026-06-11,employee,Payroll,Salary disbursement,1000000,,planned
+expense,2026-06-12,production,DEF Industrial,Equipment maintenance,150000,,planned
+expense,2026-06-12,sales,Ad Networks,Google Ads spend,75000,75000,paid
+expense,2026-06-12,statutory,Tax Authority,GST payment,300000,,planned
+expense,2026-06-13,admin,Utilities,Electricity & water,50000,50000,paid
+expense,2026-06-13,production,GHI Logistics,Shipping & delivery,100000,,planned
+expense,2026-06-14,sales,Events Co,Client conference sponsorship,200000,,planned
+expense,2026-06-14,admin,Insurance Broker,Monthly insurance,80000,80000,paid
+expense,2026-06-15,production,JKL Manufacturing,Raw materials,400000,,planned
+expense,2026-06-15,employee,Payroll,Contractor payment,250000,,planned
+income,2026-06-10,invoice,ABC Corp,Invoice #001 payment,500000,500000,received
+income,2026-06-10,advance,XYZ Ltd,Project advance,300000,300000,received
+income,2026-06-11,milestone,Tech Partners,Milestone 1 delivery,250000,,planned
+income,2026-06-12,invoice,MNO Industries,Invoice #002 payment,400000,,planned
+income,2026-06-13,advance,PQR Solutions,Phase 2 advance,200000,,planned
+income,2026-06-14,invoice,STU Corp,Invoice #003 payment,300000,,planned
+income,2026-06-15,milestone,VWX Ventures,Milestone 2 completion,500000,,planned

@@ -1,0 +1,13 @@
+type,date,category,party,planned_amount,description,status
+expense,2026-06-12,production,Vendor A,500000,Raw materials,planned
+expense,2026-06-13,admin,Office Supplies Co,200000,Office supplies,planned
+income,2026-06-13,invoice,Customer X,1000000,Invoice payment,planned
+expense,2026-06-15,production,Vendor B,750000,Production costs,planned
+expense,2026-06-16,admin,Rent Payment,500000,Monthly rent,planned
+income,2026-06-16,milestone,Customer Y,1500000,Milestone payment,planned
+expense,2026-06-18,sales,Marketing Agency,300000,Marketing campaign,planned
+expense,2026-06-20,employee,Payroll,2000000,Employee salaries,planned
+income,2026-06-20,invoice,Customer Z,800000,Invoice payment,planned
+expense,2026-06-22,production,Vendor C,600000,Raw materials,planned
+income,2026-06-25,invoice,Customer A,1200000,Invoice payment,planned
+expense,2026-06-28,statutory,Tax Payment,500000,Quarterly tax,planned

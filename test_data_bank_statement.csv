@@ -1,0 +1,36 @@
+date,description,debit,credit,balance
+2026-06-01,Opening Balance,,0,500000
+2026-06-01,Office Supplies Co - Monthly supplies,48500,,451500
+2026-06-01,Space Rental - Jun 2026,500000,,0
+2026-06-02,Acme Corp - INV-2501 May delivery,,1000000,1000000
+2026-06-03,Vendor A - Raw materials batch A,515000,,485000
+2026-06-05,Payroll - Monthly salaries,2000000,,0
+2026-06-05,GST Department - Quarterly payment,300000,,0
+2026-06-07,Beta Client - Delivery milestone completion,,750000,750000
+2026-06-08,Marketing Agency - Digital campaign,225000,,525000
+2026-06-10,Vendor B - Packaging materials,98000,,427000
+2026-06-12,Utilities - Electricity and water,82000,,345000
+2026-06-14,XYZ Solutions - INV-2502 Maintenance,,500000,845000
+2026-06-15,License Vendor - Software licenses,150000,,695000
+2026-06-20,Raw Materials Corp - Bulk purchase,820000,,0
+2026-06-22,Office Furniture - Desks and chairs,180000,,0
+2026-06-26,Global Tech - INV-2503 Support,,300000,300000
+2026-06-28,Tax Payment - Quarterly income tax,400000,,0
+2026-06-30,Insurance - Monthly premium,100000,,0
+2026-07-01,Space Rental - Jul 2026,500000,,0
+2026-07-01,Office Supplies Co - Monthly supplies,52000,,0
+2026-07-02,Acme Corp - INV-2601 June delivery,,1200000,1200000
+2026-07-03,Vendor A - Raw materials batch B,550000,,650000
+2026-07-05,Payroll - Monthly salaries,2000000,,0
+2026-07-05,GST Department - Monthly payment,250000,,0
+2026-07-08,Marketing Agency - Social media,150000,,0
+2026-07-10,Vendor B - Packaging materials,120000,,0
+2026-07-12,Utilities - Electricity and water,75000,,0
+2026-07-14,XYZ Solutions - INV-2602 Maintenance,,500000,500000
+2026-07-15,License Vendor - Dev tools subscription,100000,,400000
+2026-07-16,Google Ads - Advertising campaign,325000,,75000
+2026-07-18,Returning Client - Project retainer,,1000000,1075000
+2026-07-22,Office Furniture - Monitor and peripherals,120000,,955000
+2026-07-25,Contractor Payment - Contract work,350000,,605000
+2026-07-26,Global Tech - INV-2603 Support,,400000,1005000
+2026-07-31,Insurance - Monthly premium,100000,,905000

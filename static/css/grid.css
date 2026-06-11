@@ -1,0 +1,607 @@
+/* Grid-specific styling for Cash Flow Tracker */
+
+/* ============================================================================
+   KPI Strip
+   ============================================================================ */
+
+.kpi-strip {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: var(--spacing-sm);
+    margin-bottom: var(--spacing-md);
+    padding: var(--spacing-sm);
+    background-color: transparent;
+    border-radius: 0;
+}
+
+.kpi-card {
+    background-color: white;
+    padding: var(--spacing-md);
+    border-radius: 4px;
+    border-left: 3px solid var(--color-secondary);
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.kpi-card.alert {
+    border-left-color: var(--color-danger);
+}
+
+.kpi-label {
+    font-size: var(--font-size-sm);
+    color: #7f8c8d;
+    text-transform: uppercase;
+    font-weight: 600;
+    margin-bottom: var(--spacing-xs);
+}
+
+.kpi-value {
+    font-size: var(--font-size-xl);
+    font-weight: 600;
+    color: var(--color-dark);
+    word-break: break-word;
+}
+
+.kpi-value.editable {
+    cursor: pointer;
+    padding: var(--spacing-xs) var(--spacing-sm);
+    border-radius: 4px;
+    transition: background-color 0.2s;
+}
+
+.kpi-value.editable:hover {
+    background-color: #ecf0f1;
+}
+
+/* KPI Card Breakdown Tooltip */
+.kpi-card[data-has-breakdown="true"] {
+    position: relative;
+    cursor: help;
+}
+
+.breakdown-tooltip {
+    display: none;
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #2c3e50;
+    color: white;
+    padding: var(--spacing-md);
+    border-radius: 4px;
+    font-size: var(--font-size-xs);
+    white-space: nowrap;
+    z-index: 100;
+    margin-bottom: var(--spacing-sm);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.breakdown-tooltip::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 5px solid transparent;
+    border-top-color: #2c3e50;
+}
+
+.kpi-card[data-has-breakdown="true"]:hover .breakdown-tooltip {
+    display: block;
+}
+
+.breakdown-item {
+    display: flex;
+    justify-content: space-between;
+    gap: var(--spacing-md);
+    padding: 2px 0;
+}
+
+.cat-name {
+    font-weight: 600;
+}
+
+.cat-amount {
+    margin-left: var(--spacing-md);
+}
+
+.kpi-input {
+    font-size: var(--font-size-xl);
+    font-weight: 600;
+    padding: var(--spacing-sm);
+    border: 2px solid var(--color-secondary);
+    border-radius: 4px;
+    width: 100%;
+}
+
+/* ============================================================================
+   Grid Container & Controls
+   ============================================================================ */
+
+.grid-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--spacing-md);
+    gap: var(--spacing-md);
+    flex-wrap: wrap;
+}
+
+.grid-date-selector {
+    display: flex;
+    gap: var(--spacing-md);
+    align-items: flex-end;
+    flex-wrap: wrap;
+}
+
+.date-input-group {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+}
+
+.date-input-group label {
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    color: var(--color-dark);
+}
+
+.date-input-group input[type="date"] {
+    padding: var(--spacing-sm) var(--spacing-md);
+    border: 1px solid var(--color-border);
+    border-radius: 4px;
+    font-size: var(--font-size-sm);
+    font-family: monospace;
+    min-width: 150px;
+}
+
+.date-input-group input[type="date"]:focus {
+    outline: none;
+    border-color: var(--color-secondary);
+    box-shadow: 0 0 4px rgba(52, 152, 219, 0.2);
+}
+
+.grid-date-selector .btn {
+    padding: var(--spacing-sm) var(--spacing-md);
+    min-width: 100px;
+}
+
+.grid-date-selector .btn.active {
+    background-color: var(--color-secondary);
+    color: white;
+}
+
+.grid-container {
+    overflow-x: auto;
+    border: 1px solid var(--color-border);
+    border-radius: 4px;
+    margin-bottom: var(--spacing-md);
+    -webkit-overflow-scrolling: touch;
+}
+
+/* ============================================================================
+   Grid Table Styling
+   ============================================================================ */
+
+.grid-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: auto;
+    min-width: 1200px;
+}
+
+.grid-table thead {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+}
+
+.grid-table thead th {
+    background-color: var(--color-primary);
+    color: white;
+    padding: var(--spacing-md);
+    text-align: center;
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    border: 1px solid var(--color-border);
+    min-width: 75px;
+    white-space: normal;
+    line-height: 1.3;
+}
+
+.grid-table thead th:first-child {
+    position: sticky;
+    left: 0;
+    z-index: 51;
+    text-align: left;
+    background-color: var(--color-primary);
+    min-width: 150px;
+}
+
+.grid-table tbody tr {
+    border-bottom: 1px solid var(--color-border);
+}
+
+.grid-table tbody tr:hover {
+    background-color: #f0f0f0;
+}
+
+.grid-table tbody td {
+    padding: var(--spacing-md);
+    text-align: right;
+    font-size: var(--font-size-sm);
+    border: 1px solid #ecf0f1;
+    word-break: break-word;
+    min-width: 85px;
+    white-space: nowrap;
+}
+
+.grid-table tbody td:first-child {
+    position: sticky;
+    left: 0;
+    background-color: white;
+    text-align: left;
+    font-weight: 600;
+    color: var(--color-dark);
+    z-index: 10;
+}
+
+.grid-table tbody tr:hover td:first-child {
+    background-color: #f0f0f0;
+}
+
+/* Row Labels */
+.grid-row-label {
+    display: block;
+    font-size: var(--font-size-sm);
+    color: #7f8c8d;
+    text-transform: uppercase;
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Grid Row Expansion */
+.grid-row-parent {
+    cursor: pointer;
+    user-select: none;
+}
+
+.grid-row-parent:hover {
+    color: var(--color-secondary);
+    font-weight: 700;
+}
+
+.grid-chevron {
+    display: inline-block;
+    transition: transform 0.2s ease;
+    font-size: 12px;
+}
+
+.grid-chevron.expanded {
+    transform: rotate(90deg);
+}
+
+.grid-row-child {
+    background-color: #fafafa;
+    opacity: 0.9;
+}
+
+.grid-row-child td {
+    padding-top: 6px;
+    padding-bottom: 6px;
+}
+
+.grid-row-child td:first-child {
+    padding-left: 40px;
+    background-color: #f5f5f5;
+}
+
+.grid-child-label {
+    font-size: 12px !important;
+    color: #666 !important;
+    text-transform: none !important;
+    font-weight: normal !important;
+}
+
+/* Week Header */
+.grid-week-header {
+    background-color: #ecf0f1;
+    font-weight: 600;
+    color: var(--color-dark);
+    text-align: center;
+    border-bottom: 2px solid var(--color-border);
+}
+
+/* Weekend Highlight */
+.grid-weekend {
+    background-color: #f0f0f0;
+    color: #666;
+}
+
+.grid-weekend thead th {
+    background-color: #e0e0e0;
+    color: #333;
+    font-weight: 600;
+}
+
+/* Today Highlight (overrides weekend if today is weekend) */
+.grid-today {
+    background-color: #e3f2fd !important;
+    border: 1px solid #90caf9 !important;
+    color: inherit !important;
+}
+
+/* Status Colors in Grid */
+.grid-missed {
+    background-color: rgba(231, 76, 60, 0.1);
+    color: var(--color-danger);
+    font-weight: 600;
+}
+
+.grid-delayed {
+    background-color: rgba(243, 156, 18, 0.1);
+    color: var(--color-warning);
+    font-weight: 600;
+}
+
+.grid-positive {
+    color: var(--accent-inflow);
+    font-weight: 500;
+}
+
+.grid-negative {
+    color: var(--color-danger);
+    font-weight: 500;
+}
+
+/* ============================================================================
+   Tabs (for future use in reconciliation)
+   ============================================================================ */
+
+.tabs {
+    display: flex;
+    border-bottom: 2px solid var(--color-border);
+    margin-bottom: var(--spacing-lg);
+    gap: 0;
+}
+
+.tab {
+    padding: var(--spacing-md);
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    color: #7f8c8d;
+    transition: all 0.2s;
+    border-bottom: 3px solid transparent;
+    margin-bottom: -2px;
+}
+
+.tab:hover {
+    color: var(--color-dark);
+}
+
+.tab.active {
+    color: var(--color-secondary);
+    border-bottom-color: var(--color-secondary);
+}
+
+.tab-content {
+    display: none;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+/* ============================================================================
+   Category Filters
+   ============================================================================ */
+
+.filter-chips {
+    display: flex;
+    gap: var(--spacing-sm);
+    margin-bottom: var(--spacing-md);
+    flex-wrap: wrap;
+}
+
+.chip {
+    padding: var(--spacing-sm) var(--spacing-md);
+    background-color: var(--color-light);
+    border: 1px solid var(--color-border);
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-size: var(--font-size-sm);
+    white-space: nowrap;
+}
+
+.chip:hover {
+    background-color: #d5dbdb;
+}
+
+.chip.active {
+    background-color: var(--color-secondary);
+    color: white;
+    border-color: var(--color-secondary);
+}
+
+/* ============================================================================
+   Pagination
+   ============================================================================ */
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    gap: var(--spacing-sm);
+    margin-top: var(--spacing-lg);
+    padding: var(--spacing-md);
+}
+
+.pagination .btn {
+    min-width: 40px;
+    padding: var(--spacing-sm);
+    text-align: center;
+}
+
+.pagination .btn.active {
+    background-color: var(--color-secondary);
+    color: white;
+}
+
+.pagination .btn:disabled {
+    opacity: 0.3;
+    cursor: not-allowed;
+}
+
+/* ============================================================================
+   CSV Import Page Styling
+   ============================================================================ */
+
+.import-step {
+    margin-bottom: var(--spacing-xl);
+}
+
+.import-step h3 {
+    font-size: var(--font-size-lg);
+    color: var(--color-dark);
+    margin-bottom: var(--spacing-md);
+    padding-bottom: var(--spacing-md);
+    border-bottom: 2px solid var(--color-border);
+}
+
+.upload-zone {
+    border: 2px dashed var(--color-border);
+    border-radius: 8px;
+    background-color: #fafafa;
+    transition: all 0.2s;
+    min-height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.upload-zone:hover {
+    border-color: var(--color-secondary);
+    background-color: #f0f7ff;
+}
+
+.upload-zone.dragover {
+    border-color: var(--color-secondary);
+    background-color: #e8f4ff;
+    box-shadow: 0 0 10px rgba(52, 152, 219, 0.2);
+}
+
+.preview-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12px;
+    background-color: white;
+}
+
+.preview-table th {
+    background-color: var(--color-success);
+    color: white;
+    padding: 10px 8px;
+    text-align: left;
+    font-weight: 600;
+}
+
+.preview-table td {
+    padding: 8px;
+    border: 1px solid #eee;
+    text-align: left;
+}
+
+.preview-table tbody tr:hover {
+    background-color: #f9f9f9;
+}
+
+.preview-table-wrapper {
+    max-height: 400px;
+    overflow-y: auto;
+    border: 1px solid var(--color-border);
+    border-radius: 6px;
+}
+
+/* ============================================================================
+   Responsive Grid
+   ============================================================================ */
+
+@media (max-width: 1024px) {
+    .kpi-strip {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .grid-table thead th {
+        min-width: 80px;
+        padding: var(--spacing-sm);
+        font-size: 11px;
+    }
+
+    .grid-table tbody td {
+        padding: var(--spacing-sm);
+        font-size: 11px;
+    }
+}
+
+@media (max-width: 768px) {
+    .kpi-strip {
+        grid-template-columns: 1fr;
+    }
+
+    .grid-controls {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .grid-toggle .btn {
+        flex: 1;
+    }
+
+    .grid-table thead th {
+        min-width: 60px;
+        padding: 6px;
+        font-size: 10px;
+    }
+
+    .grid-table tbody td {
+        padding: 6px;
+        font-size: 10px;
+    }
+
+    .grid-row-label {
+        font-size: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .grid-container {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .kpi-card {
+        padding: var(--spacing-sm);
+    }
+
+    .kpi-label {
+        font-size: 10px;
+    }
+
+    .kpi-value {
+        font-size: var(--font-size-lg);
+    }
+
+    .filter-chips {
+        gap: 4px;
+    }
+
+    .chip {
+        padding: 4px 8px;
+        font-size: 10px;
+    }
+}

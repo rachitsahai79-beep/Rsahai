@@ -1,0 +1,330 @@
+/* Reconciliation UI styling (Phase 2+) */
+
+.upload-zone {
+    border: 2px dashed var(--color-secondary);
+    border-radius: 8px;
+    padding: var(--spacing-lg);
+    text-align: center;
+    background-color: #f0f8ff;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.upload-zone:hover {
+    border-color: var(--color-primary);
+    background-color: #e8f4ff;
+}
+
+.upload-zone.dragging {
+    border-color: var(--color-success);
+    background-color: #e8f8f5;
+}
+
+.upload-icon {
+    font-size: 48px;
+    margin-bottom: var(--spacing-md);
+}
+
+.upload-text {
+    font-size: var(--font-size-lg);
+    color: var(--color-dark);
+    margin-bottom: var(--spacing-sm);
+}
+
+.upload-hint {
+    font-size: var(--font-size-sm);
+    color: #7f8c8d;
+}
+
+.upload-input {
+    display: none;
+}
+
+/* Progress Bar */
+.progress-bar {
+    width: 100%;
+    height: 4px;
+    background-color: var(--color-light);
+    border-radius: 2px;
+    overflow: hidden;
+    margin-bottom: var(--spacing-md);
+}
+
+.progress-fill {
+    height: 100%;
+    background-color: var(--color-success);
+    width: 0%;
+    transition: width 0.3s ease;
+}
+
+.progress-text {
+    font-size: var(--font-size-sm);
+    color: #7f8c8d;
+    text-align: center;
+}
+
+/* Reconciliation Summary */
+.reconcile-summary {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-lg);
+    padding: var(--spacing-md);
+    background-color: #f8f9fa;
+    border-radius: 8px;
+}
+
+.summary-item {
+    text-align: center;
+    padding: var(--spacing-md);
+    background-color: white;
+    border-radius: 6px;
+    border-left: 4px solid var(--color-secondary);
+}
+
+.summary-item.success {
+    border-left-color: var(--color-success);
+}
+
+.summary-item.warning {
+    border-left-color: var(--color-warning);
+}
+
+.summary-item.danger {
+    border-left-color: var(--color-danger);
+}
+
+.summary-label {
+    font-size: var(--font-size-sm);
+    color: #7f8c8d;
+    text-transform: uppercase;
+    font-weight: 600;
+    margin-bottom: var(--spacing-xs);
+}
+
+.summary-value {
+    font-size: var(--font-size-xl);
+    font-weight: 600;
+    color: var(--color-dark);
+}
+
+/* Reconciliation Result Tabs */
+.reconcile-tabs {
+    display: flex;
+    border-bottom: 2px solid var(--color-border);
+    margin-bottom: var(--spacing-lg);
+    gap: 0;
+}
+
+.reconcile-tab {
+    padding: var(--spacing-md);
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    color: #7f8c8d;
+    transition: all 0.2s;
+    border-bottom: 3px solid transparent;
+    margin-bottom: -2px;
+    position: relative;
+}
+
+.reconcile-tab:hover {
+    color: var(--color-dark);
+}
+
+.reconcile-tab.active {
+    color: var(--color-secondary);
+    border-bottom-color: var(--color-secondary);
+}
+
+.reconcile-tab-badge {
+    display: inline-block;
+    background-color: var(--color-light);
+    border-radius: 12px;
+    padding: 2px 6px;
+    font-size: 10px;
+    margin-left: 4px;
+    font-weight: 600;
+    color: var(--color-dark);
+}
+
+.reconcile-tab.active .reconcile-tab-badge {
+    background-color: var(--color-secondary);
+    color: white;
+}
+
+.reconcile-content {
+    display: none;
+}
+
+.reconcile-content.active {
+    display: block;
+}
+
+/* Match Result Table */
+.match-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.match-table thead th {
+    background-color: #ecf0f1;
+    padding: var(--spacing-md);
+    text-align: left;
+    font-weight: 600;
+    border-bottom: 2px solid var(--color-border);
+    font-size: var(--font-size-sm);
+}
+
+.match-table tbody td {
+    padding: var(--spacing-md);
+    border-bottom: 1px solid var(--color-border);
+    font-size: var(--font-size-sm);
+}
+
+.match-table tbody tr:hover {
+    background-color: #f8f9fa;
+}
+
+.match-score {
+    display: inline-block;
+    padding: var(--spacing-xs) var(--spacing-sm);
+    background-color: #ecf0f1;
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: var(--font-size-sm);
+}
+
+.match-score.high {
+    background-color: rgba(39, 174, 96, 0.2);
+    color: var(--color-success);
+}
+
+.match-score.medium {
+    background-color: rgba(243, 156, 18, 0.2);
+    color: var(--color-warning);
+}
+
+.match-score.low {
+    background-color: rgba(231, 76, 60, 0.2);
+    color: var(--color-danger);
+}
+
+/* Possible Match Row */
+.possible-match-row {
+    background-color: #fffbea;
+    border-left: 4px solid var(--color-warning);
+}
+
+.possible-match-row:hover {
+    background-color: #fff9e0;
+}
+
+.match-actions {
+    display: flex;
+    gap: var(--spacing-sm);
+}
+
+.match-actions .btn {
+    padding: 4px 8px;
+    font-size: var(--font-size-sm);
+}
+
+/* Unmatched / Unplanned Actions */
+.entry-actions {
+    display: flex;
+    gap: var(--spacing-sm);
+    flex-wrap: wrap;
+}
+
+.entry-actions .btn {
+    padding: 4px 8px;
+    font-size: var(--font-size-sm);
+}
+
+/* Manual Link Modal */
+.manual-link-modal {
+    max-width: 600px;
+}
+
+.entry-search {
+    margin-bottom: var(--spacing-md);
+}
+
+.entry-search input {
+    width: 100%;
+    padding: var(--spacing-md);
+    border: 1px solid var(--color-border);
+    border-radius: 4px;
+}
+
+.entry-list {
+    max-height: 300px;
+    overflow-y: auto;
+    border: 1px solid var(--color-border);
+    border-radius: 4px;
+}
+
+.entry-item {
+    padding: var(--spacing-md);
+    border-bottom: 1px solid var(--color-border);
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.entry-item:hover {
+    background-color: #f0f8ff;
+}
+
+.entry-item.selected {
+    background-color: #e8f4ff;
+    border-left: 4px solid var(--color-secondary);
+}
+
+.entry-item-date {
+    font-weight: 600;
+    color: var(--color-dark);
+}
+
+.entry-item-party {
+    font-size: var(--font-size-sm);
+    color: #7f8c8d;
+}
+
+.entry-item-amount {
+    font-weight: 600;
+    color: var(--color-secondary);
+    text-align: right;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .reconcile-summary {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .match-table {
+        font-size: var(--font-size-sm);
+    }
+
+    .match-table thead th,
+    .match-table tbody td {
+        padding: var(--spacing-sm);
+    }
+}
+
+@media (max-width: 480px) {
+    .reconcile-tabs {
+        flex-wrap: wrap;
+    }
+
+    .reconcile-tab {
+        padding: var(--spacing-sm);
+        font-size: var(--font-size-sm);
+    }
+
+    .reconcile-summary {
+        grid-template-columns: 1fr;
+    }
+}

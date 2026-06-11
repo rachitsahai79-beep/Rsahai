@@ -1,0 +1,14 @@
+Date,Description,Debit,Credit,Balance
+2026-06-12,Opening Balance,,5000000,5000000
+2026-06-12,Vendor A - Raw materials,500000,,4500000
+2026-06-13,Office Supplies Co,200000,,4300000
+2026-06-13,Customer X - Invoice Payment,,-1000000,5300000
+2026-06-15,Vendor B - Production costs,750000,,4550000
+2026-06-16,Rent Payment,500000,,4050000
+2026-06-16,Customer Y - Milestone,,-1500000,5550000
+2026-06-18,Marketing Agency,300000,,5250000
+2026-06-20,Payroll - Salaries,2000000,,3250000
+2026-06-20,Customer Z - Invoice,,-800000,4050000
+2026-06-22,Vendor C - Raw materials,600000,,3450000
+2026-06-25,Customer A - Invoice,,-1200000,4650000
+2026-06-28,Tax Payment,500000,,4150000
